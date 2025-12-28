@@ -1,0 +1,7 @@
+{
+  "name": "Universal AI Chatbot",
+  "description": "A world-class AI chatbot application that rivals leading AI platforms, built with React and Tailwind CSS. It features a sleek, responsive interface for managing conversations and interacting with an AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
